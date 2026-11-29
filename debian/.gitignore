@@ -3,4 +3,7 @@ changelog
 control
 copyright
 svcron.dsc
+prerm
+preinst
+postinst
 debian.tar.gz

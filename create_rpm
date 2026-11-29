@@ -17,6 +17,7 @@ if [ $? -ne 0 ] ; then
 	exit 1
 fi
 make svcron.spec
+cp svcron.spec $HOME/stage/$d-$version
 make clean
 make distclean
 if test -f $HOME/.rpmmacros
@@ -40,10 +41,4 @@ tar \
 	--exclude="svcron-$version/crontabs" \
 	-cf - svcron-$version | gzip -c > $rpmbuild/SOURCES/svcron-$version.tar.gz
 cd svcron-$version
-rpmbuild -bb svcron
-if test $# -eq 1
-then
-	rpmbuild -bb --clean --target $1 svcron.spec
-else
-	rpmbuild -bb --clean svcron.spec
-fi
+rpmbuild -bb --clean svcron.spec

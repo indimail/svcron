@@ -44,3 +44,5 @@ svcron.8
 svcrontab.1
 svcrontab.5
 RCS
+PKGBUILD
+create_service

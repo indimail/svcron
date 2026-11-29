@@ -36,6 +36,7 @@ build-stamp:
 	#
 	autoreconf -fis
 	./configure --prefix=${prefix} \
+		--libexecdir=${prefix}/libexec/svcron \
 		--enable-crondir=/etc/indimail/cron \
 		--enable-spooldir=crontabs \
 		--enable-syscrondir=/etc/indimail/cron/cron.d \

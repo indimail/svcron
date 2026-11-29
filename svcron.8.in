@@ -84,7 +84,16 @@ exec /usr/bin/setuidgid qmaill \
 EOF
 # chmod +x /service/drsync/log/run
 
-# svcrontab -u mbhangui -e -d /service/drsync/cron
+# cat > $HOME/cron.tmp << EOF
+*/5 * * * * /usr/bin/drsync
+EOF
+# svcrontab -u mbhangui -d /service/drsync/cron $HOME/cron.tmp
+
+or
+
+# echo "*/5 * * * * /usr/bin/drsync" | \
+    svcrontab -u mbhangui -d /service/drsync/cron -
+
 # chown mbhangui:mbhangui /service/drsync/cron/mbhangui
 .EE
 
