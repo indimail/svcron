@@ -23,13 +23,13 @@
 svcrontab \- maintain svcrontab files for individual users (based on Vixie Cron)
 
 .SH SYNOPSIS
-\fBsvcrontab\fR [ \fB\-u\fR \fIuser\fR ] \fIfile\fR
+\fBsvcrontab\fR [ \fB\-u\fR \fIuser\fR ] \fIfile\fR | \fB\-\fR
 .br
 \fBsvcrontab\fR [ \fB\-u\fR \fIuser\fR ]
 [ \fB\-l\fR " | " \fB\-r\fR " | " \fB\-e\fR " ] [ -d dir ]
 
 .SH DESCRIPTION
-\fBsvcrontab\fR is the program used to install, deinstall or list the
+\fBsvcrontab\fR is the program used to install, deinstall, edit or list the
 tables used to drive the \fBsvcron\fR (8) program. These tables are present
 in @crondir@ directory. You have three kinds of tables. One is the
 @syscrontab@ file. Then you have the spool directory @crondir@/@spooldir@.
